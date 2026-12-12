@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comunidad Activa - Tu Voz en el Barrio</title>
+  <!-- Enlace al archivo CSS separado -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- BARRA DE ACCESIBILIDAD Y NAVEGACIÓN -->
+  <header class="top-header">
+    <div class="container header-content">
+      <div class="logo-area">
+        <span class="logo-icon">🏘️</span>
+        <div>
+          <h1>Comunidad Activa</h1>
+          <p class="subtitle">Portal vecinal fácil y cercano</p>
+        </div>
+      </div>
+
+      <div class="accessibility-controls" aria-label="Controles de lectura">
+        <span class="font-label">Tamaño de letra:</span>
+        <button type="button" class="btn-font" onclick="cambiarTamanoTexto(-1)" aria-label="Reducir texto">A-</button>
+        <button type="button" class="btn-font" onclick="cambiarTamanoTexto(0)" aria-label="Texto normal">Normal</button>
+        <button type="button" class="btn-font" onclick="cambiarTamanoTexto(1)" aria-label="Aumentar texto">A+</button>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Secciones principales">
+      <div class="container nav-links">
+        <a href="#emergencia-reporte">🚨 Emergencia y Reportes</a>
+        <a href="#diccionario-facil">📖 Diccionario Fácil</a>
+        <a href="#actividades">📅 Actividades Comunitarias</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- =========================================================
+         SEGMENTO 1: EMERGENCIA Y MENSAJE RÁPIDO A AUTORIDADES
+         ========================================================= -->
+    <section id="emergencia-reporte" class="section-block">
+      <!-- BOTÓN DE EMERGENCIA -->
+      <div class="emergency-banner" role="region" aria-label="Alerta de emergencia inmediata">
+        <div class="emergency-text">
+          <h2>🚨 ¿Peligro inmediato en la calle?</h2>
+          <p>Si ves un accidente, robo, incendio o cable caído, presiona el botón rojo para avisar de inmediato a Serenazgo y Policía.</p>
+        </div>
+        <button type="button" id="btnEmergencia" class="btn-emergency" onclick="activarEmergencia()">
+          🚨 ALERTAR AHORA
+        </button>
+      </div>
+
+      <!-- FORMULARIO DE MENSAJE RÁPIDO -->
+      <div class="card">
+        <div class="card-header">
+          <h2>📢 Enviar Mensaje Rápido a las Autoridades</h2>
+          <p>¿Hay basura acumulada, un bache o falta de luz? Cuéntanos aquí en 3 pasos sencillos.</p>
+        </div>
+
+        <form id="formReporte" class="quick-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="nombreVecino">1. Tu nombre (opcional):</label>
+              <input type="text" id="nombreVecino" placeholder="Ej. María Gómez" />
+            </div>
+
+            <div class="form-group">
+              <label for="tipoProblema">2. ¿Qué problema ocurre? *</label>
+              <select id="tipoProblema" required>
+                <option value="">-- Elige una opción --</option>
+                <option value
